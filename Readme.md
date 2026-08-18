@@ -154,7 +154,7 @@ Cap=1024 P=8 C=2 Throughput=2200000 ops/sec
     <li>Context switching overhead</li>
 </ul>
 
-<h2>Possible Improvements</h2>
+<h2>Still to be implemented</h2>
 <ul>
     <li>Lock-free implementation</li>
     <li>Sharded queues</li>
