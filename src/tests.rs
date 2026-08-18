@@ -1,5 +1,5 @@
 use super::*;
-use std::sync::Arc;
+use std::sync::Arc; // Atomic reference counting
 use std::thread;
 
 #[test]
